@@ -1,0 +1,344 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en" lang="en" dir="ltr">
+
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <title>
+    iPXE - open source boot firmware [cfg:platform]
+  </title>
+
+  <meta name="generator" content="DokuWiki" />
+  <meta name="robots" content="index,follow" />
+  <meta name="keywords" content="cfg,platform" />
+  <link rel="search" type="application/opensearchdescription+xml" href="/lib/exe/opensearch.php" title="iPXE - open source boot firmware" />
+  <link rel="start" href="/" />
+  <link rel="contents" href="/cfg/platform?do=index" title="Sitemap" />
+  <link rel="manifest" href="/lib/exe/manifest.php" />
+  <link rel="alternate" type="application/rss+xml" title="Recent Changes" href="/feed.php" />
+  <link rel="alternate" type="application/rss+xml" title="Current namespace" href="/feed.php?mode=list&amp;ns=cfg" />
+  <link rel="alternate" type="text/html" title="Plain HTML" href="/_export/xhtml/cfg/platform" />
+  <link rel="alternate" type="text/plain" title="Wiki Markup" href="/_export/raw/cfg/platform" />
+  <link rel="canonical" href="https://www.ipxe.org/cfg/platform" />
+  <link rel="stylesheet" type="text/css" href="/lib/exe/css.php?t=doogiestpl&amp;tseed=c353b386e7712527745f967265a28687" />
+  <!--[if gte IE 9]><!-->
+  <script type="text/javascript">/*<![CDATA[*/var NS = 'cfg'; var JSINFO = { "id": "cfg:platform", "namespace": "cfg", "ACT": "show", "useHeadingNavigation": 0, "useHeadingContent": 0 };
+    /*!]]>*/</script>
+  <script type="text/javascript" charset="utf-8" src="/lib/exe/jquery.php?tseed=23f888679b4f1dc26eef34902aca964f"></script>
+  <script type="text/javascript" charset="utf-8" src="/lib/exe/js.php?t=doogiestpl&amp;tseed=c353b386e7712527745f967265a28687"></script>
+  <!--<![endif]-->
+  <link rel="shortcut icon" href="/lib/tpl/doogiestpl/images/favicon.ico" />
+  <link rel="apple-touch-icon" href="/lib/tpl/doogiestpl/images/apple-touch-icon.png" />
+</head>
+
+<body>
+  <div class="dokuwiki ">
+
+    <!-- login state -->
+    <div class="user">
+    </div>
+
+    <!--  breadcrumbs -->
+
+
+    <div class="clearer"></div>
+
+
+    <div class="stylehead">
+      <div class="header">
+        <div class="logo">
+          <a href="/start" name="dokuwiki__top" id="dokuwiki__top" accesskey="h" title="[ALT+H]">iPXE - open source boot firmware</a>
+        </div>
+        <div class="tools">
+          <div class="pagename">
+            <!-- mcb30 - removed backlinks and replaced with logo -->
+            <a href="/start" name="dokuwiki__logo" id="dokuwiki__logo"><img src="/_media/logos/ipxe-small.png" width="159" height="105" alt="iPXE logo" /></a>
+          </div>
+        </div>
+
+        <div class="clearer"></div>
+        <div class="tabnav" id="tab__nav">
+          <ul>
+            <li class="level1">
+              <div class="li"> <span class="curid"><a href="/start" class="wikilink1" title="start">Home</a></span></div>
+            </li>
+            <li class="level1">
+              <div class="li"> <a href="/download" class="wikilink1" title="download">Download</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"> <a href="/pics" class="wikilink1" title="pics">Screenshots</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"> <a href="/docs" class="wikilink1" title="docs">Documentation</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"> <a href="/faq" class="wikilink1" title="faq">FAQ</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"> <a href="/contact" class="wikilink1" title="contact">Contact</a></div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="clearer"></div>
+      </div>
+    </div>
+
+
+    <div class="page">
+      <!-- ......... wikipage start ......... -->
+      <!-- TOC START -->
+      <div id="dw__toc" class="dw__toc">
+        <h3 class="toggle">Table of Contents</h3>
+        <div>
+
+          <ul class="toc">
+            <li class="level1">
+              <div class="li"><a href="#name">Name</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"><a href="#details">Details</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"><a href="#examples">Examples</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"><a href="#description">Description</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"><a href="#see_also">See also</a></div>
+            </li>
+            <li class="level1">
+              <div class="li"><a href="#notes">Notes</a></div>
+            </li>
+          </ul>
+        </div>
+      </div>
+      <!-- TOC END -->
+
+      <h1 id="firmware_platform_setting">Firmware platform setting</h1>
+      <div class="level1">
+
+      </div>
+
+      <h2 id="name">Name</h2>
+      <div class="level2">
+        <pre class="code">  platform</pre>
+
+      </div>
+
+      <h2 id="details">Details</h2>
+      <div class="level2">
+        <div class="table sectionedit1">
+          <table class="inline">
+            <tr class="row0">
+              <th class="col0 leftalign"> Type </th>
+              <td class="col1 leftalign"> <a href="/cfgtype/string" class="wikilink1" title="cfgtype:string">String</a> </td>
+            </tr>
+            <tr class="row1">
+              <th class="col0 leftalign"> <abbr title="Dynamic Host Configuration Protocol">DHCP</abbr> option number </th>
+              <td class="col1 leftalign"> not applicable </td>
+            </tr>
+            <tr class="row2">
+              <th class="col0 leftalign"> ISC dhcpd syntax </th>
+              <td class="col1 leftalign"> not applicable </td>
+            </tr>
+          </table>
+        </div>
+
+      </div>
+
+      <h2 id="examples">Examples</h2>
+      <div class="level2">
+
+      </div>
+
+      <h4 id="display_the_firmware_platform">Display the firmware platform</h4>
+      <div class="level4">
+        <pre class="code">  iPXE&gt; show platform
+  builtin/platform:string = pcbios</pre>
+
+      </div>
+
+      <h4 id="test_whether_or_not_current_platform_is_u_efi">Test whether or not current platform is (U)EFI</h4>
+      <div class="level4">
+        <pre class="code">  iseq ${platform} efi &amp;&amp; goto is_efi || goto not_efi</pre>
+
+      </div>
+
+      <h2 id="description">Description</h2>
+      <div class="level2">
+
+        <p>
+          Specifies the firmware platform on which iPXE is running. Possible values are:
+        </p>
+        <div class="table sectionedit2">
+          <table class="inline">
+            <tr class="row0">
+              <th class="col0 leftalign"> <code>pcbios</code> </th>
+              <td class="col1 leftalign"> Standard PC BIOS </td>
+            </tr>
+            <tr class="row1">
+              <th class="col0 leftalign"> <code>efi</code> </th>
+              <td class="col1 leftalign"> (U)EFI </td>
+            </tr>
+            <tr class="row2">
+              <th class="col0 leftalign"> <code>linux</code> </th>
+              <td class="col1 leftalign"> Linux (for development and testing purposes only) </td>
+            </tr>
+          </table>
+        </div>
+
+      </div>
+
+      <h2 id="see_also">See also</h2>
+      <div class="level2">
+        <ul>
+          <li class="level1">
+            <div class="li"> <code><a href="/cfg/buildarch" class="wikilink1" title="cfg:buildarch">buildarch</a></code></div>
+          </li>
+          <li class="level1">
+            <div class="li"> <a href="/cfg" class="wikilink1" title="cfg">List of all iPXE settings</a></div>
+          </li>
+        </ul>
+
+      </div>
+
+      <h2 id="notes">Notes</h2>
+      <div class="level2">
+
+        <p>
+          If you are using a sophisticated <abbr title="Dynamic Host Configuration Protocol">DHCP</abbr> server such as <a href="http://www.isc.org/software/dhcp" class="urlextern" title="http://www.isc.org/software/dhcp">ISC dhcpd</a>, then you may use the contents of the <abbr title="Dynamic Host Configuration Protocol">DHCP</abbr> request to differentiate between BIOS and EFI clients. The <abbr title="Dynamic Host Configuration Protocol">DHCP</abbr> Client Architecture option (code 93) will indicate the client architecture as specified by <a href="http://tools.ietf.org/html/rfc4578" class="urlextern" title="http://tools.ietf.org/html/rfc4578">RFC 4578</a>:
+        </p>
+        <div class="table sectionedit3">
+          <table class="inline">
+            <thead>
+              <tr class="row0">
+                <th class="col0 leftalign"> <abbr title="Dynamic Host Configuration Protocol">DHCP</abbr> option 93 </th>
+                <th class="col1 leftalign"> Client architecture </th>
+              </tr>
+            </thead>
+            <tr class="row1">
+              <td class="col0 leftalign"> 0 </td>
+              <td class="col1 leftalign"> Standard PC BIOS </td>
+            </tr>
+            <tr class="row2">
+              <td class="col0 leftalign"> 6 </td>
+              <td class="col1 leftalign"> 32-bit x86 EFI </td>
+            </tr>
+            <tr class="row3">
+              <td class="col0 leftalign"> 7 </td>
+              <td class="col1 leftalign"> 64-bit x86 EFI </td>
+            </tr>
+            <tr class="row4">
+              <td class="col0 leftalign"> 9 </td>
+              <td class="col1 leftalign"> 64-bit x86 EFI (obsolete) </td>
+            </tr>
+            <tr class="row5">
+              <td class="col0 leftalign"> 10 </td>
+              <td class="col1 leftalign"> 32-bit ARM EFI </td>
+            </tr>
+            <tr class="row6">
+              <td class="col0 leftalign"> 11 </td>
+              <td class="col1 leftalign"> 64-bit ARM EFI </td>
+            </tr>
+          </table>
+        </div>
+
+        <p>
+          You could use this to determine which version of iPXE to provide to a particular client. For example, in <code>/etc/dhcpd.conf</code>:
+        </p>
+        <pre class="code">  option client-arch code 93 = unsigned integer 16;
+  if exists client-arch {
+     if option client-arch = 00:00 {
+       filename &quot;bin/undionly.kpxe&quot;;
+     } elsif option client-arch = 00:06 {
+       filename &quot;bin-i386-efi/ipxe.efi&quot;;
+     } elsif option client-arch = 00:07 {
+       filename &quot;bin-x86_64-efi/ipxe.efi&quot;;
+     } elsif option client-arch = 00:09 {
+       filename &quot;bin-x86_64-efi/ipxe.efi&quot;;
+     } elsif option client-arch = 00:0a {
+       filename &quot;bin-arm32-efi/ipxe.efi&quot;;
+     } elsif option client-arch = 00:0b {
+       filename &quot;bin-arm64-efi/ipxe.efi&quot;;
+     }
+  }</pre>
+
+      </div>
+
+      <!-- ......... wikipage stop  ......... -->
+    </div>
+
+    <div class="clearer"></div>
+
+
+
+    <!-- footer -->
+    <div class="stylefoot">
+
+
+      <div class="bar" id="bar__bottom">
+        <!-- page metadata -->
+        <div class="meta">
+          <div class="doc">
+            <bdi>cfg/platform.txt</bdi> · Last modified: 2017/12/28 17:22 by <bdi>mcb30</bdi>
+          </div>
+        </div>
+
+        <!-- page actions -->
+        <div class="bar-left" id="bar__bottomleft">
+          <form class="button btn_login" method="get" action="/cfg/platform">
+            <div class="no"><input type="hidden" name="do" value="login" /><input type="hidden" name="sectok" value="" /><button type="submit" title="Log In">Log In</button></div>
+          </form>
+        </div>
+
+        <!-- search form -->
+        <div class="bar-right" id="bar__bottomright">
+          <div class="searchbox">
+            <form action="/start" method="get" role="search" class="search doku_form" id="dw__search" accept-charset="utf-8"><input type="hidden" name="do" value="search" /><input type="hidden" name="id" value="cfg:platform" />
+              <div class="no"><input name="q" type="text" class="edit" title="[F]" accesskey="f" placeholder="Search" autocomplete="on" id="qsearch__in" value="" /><button value="1" type="submit" title="Search">Search</button>
+                <div id="qsearch__out" class="ajax_qsearch JSpopup"></div>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="clearer"></div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+  <div class="footerinc">
+
+    <a href="/feed.php" title="Recent changes RSS feed"><img src="/lib/tpl/doogiestpl/images/button-rss.png" width="80" height="15" alt="Recent changes RSS feed" /></a>
+
+    <a href="http://creativecommons.org/licenses/by-sa/4.0/" rel="license"><img src="/lib/images/license/button/cc-by-sa.png" alt="CC Attribution-Share Alike 4.0 International" /></a>
+    <a href="https://dokuwiki.org/" title="Driven by DokuWiki"><img src="/lib/tpl/doogiestpl/images/button-dw.png" width="80" height="15" alt="Driven by DokuWiki" /></a>
+
+
+  </div>
+
+  <!-- mcb30 - added CC attribution footer -->
+  <div class="dokuwiki">
+    <div class="meta">
+      <div class="doc">
+        All uses of this content must include an attribution to the iPXE
+        project and the URL https://ipxe.org
+      </div>
+      <div class="doc">
+        References to "iPXE" may not be altered or removed.
+      </div>
+    </div>
+  </div>
+
+  <div class="no">
+    <img src="/lib/exe/indexer.php?id=cfg%3Aplatform&amp;1797422181" width="2" height="1" alt="" />
+  </div>
+
+</body>
+
+</html>
