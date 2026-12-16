@@ -1,5 +1,5 @@
 # Справка
-`sudo kesl-control --get-task-list`
+`kesl-control --help`
 ```txt
 [-T] --get-task-list                  получить список всех задач
                                       --json в формате json
