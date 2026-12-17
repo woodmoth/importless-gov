@@ -12,6 +12,7 @@
       * [/etc/dnsmasq.d/fog.conf](/guides/fog/install/with-external-dhcp/src/fog.conf)
       * [/etc/systemd/system/fog-pxe-proxy.service](/guides/fog/install/with-external-dhcp/src/fog-pxe-proxy.service)
 
+### Антивирусное программное обеспечение
 * Kaspersky Endpoint Security for Linux
   * Настройки задач безопасности (разрешений)
     * [понятно](/guides/kesl/configure/task/guide.md)
