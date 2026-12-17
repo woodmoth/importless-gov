@@ -15,23 +15,23 @@ sudo apt update
 sudo apt upgrade
 echo
 sudo apt install glances
-echo 'Server state dashboard for FOG operations'
+echo 'Server state dashboard for FOG operations, useful'
 echo
 sudo apt install lynx
 lynx wiki.fogproject.org/wiki/index.php
-echo 'Oficial FOG Wiki'
+echo 'Oficial FOG Wiki, useful'
 echo
 sudo apt install dnsmasq-base
 dnsmasq -v
 echo 'README: Using FOG with no DHCP server: ProxyDHCP with dnsmasq'
 echo
-sudo git clone --branch stable https://github.com/FOGProject/fogproject.git /opt/fog-src
+sudo git clone --branch stable https://github.com/FOGProject/fogproject.git /opt/fog-src/
 echo 'FOGProject source files'
 echo
 sudo /opt/fog-src/bin/installfog.sh
 echo 'FOGProject, no designated DHCP'
 echo
-sudo mkdir /etc/dnsmasq.d
+sudo mkdir /etc/dnsmasq.d/
 sudo vim /etc/dnsmasq.d/fog.conf
 dnsmasq --test --conf-file=/etc/dnsmasq.d/fog.conf
 sudo chmod 0644 /etc/dnsmasq.d/fog.conf
