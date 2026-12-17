@@ -9,6 +9,7 @@
     * [настройки](/guides/fog/install/with-external-dhcp/src/specs.md)
       * [/etc/netplan/00-LAN.yaml](/guides/fog/install/with-external-dhcp/src/00-LAN.yaml)
       * [/etc/netplan/01-Internet.yaml](/guides/fog/install/with-external-dhcp/src/01-Internet.yaml)
+      * [/etc/hostname](/guides/fog/install/with-external-dhcp/src/hostname)
       * [/etc/dnsmasq.d/fog.conf](/guides/fog/install/with-external-dhcp/src/fog.conf)
       * [/etc/systemd/system/fog-pxe-proxy.service](/guides/fog/install/with-external-dhcp/src/fog-pxe-proxy.service)
 
