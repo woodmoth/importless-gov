@@ -5,7 +5,7 @@
 * Установка и настройка **FOG** для множественного развёртывания операционных систем в локальных сетях организаций
   * В ЛВС с уже существующим DHCP сервером
     * [коротко](/guides/fog/install/with-external-dhcp/terminal.sh)
-    <!-- * понятно -->
+    * [понятно](/guides/fog/install/with-external-dhcp/guide.md)
     * [настройки](/guides/fog/install/with-external-dhcp/src/specs.md)
       * [/etc/netplan/00-LAN.yaml](/guides/fog/install/with-external-dhcp/src/00-LAN.yaml)
       * [/etc/netplan/01-Internet.yaml](/guides/fog/install/with-external-dhcp/src/01-Internet.yaml)
