@@ -1,4 +1,25 @@
+# Загрузка в FOG с целевого устройства (клиента)
+В настройках **BIOS / UEFI** найти всё, что связано с понятиями:
+
+Network Stack ; Onboard LAN Boot / Сетевой стек\
+Compatibility Support Module (CSM) / Модуль совместимости\
+Secureboot / Безопасная загрузка\
+Boot order / Порядок загрузки\
+PXE Boot ; ~~Realtek~~ Сетевая карта - в загрузочных устройствах
+
+Убедится, что устройство находится и общается в локальной сети с DHCP и FOG сервером
+
+1. Войти в BIOS / UEFI
+2. Если отключен, включить Network Stack
+3. Если не Other OS / Disabled, настроить / отключить Secureboot
+4. Если есть CSM или иные упоминания Legacy, убедиться, что там UEFI FIRST / UEFI ONLY для сетевых устройств
+5. Если не появилось новых устройств загрузки, сохранить настройки и перезагрузить устройство
+6. Отключить все загрузочные устройства, кроме PXE Boot / ~~Realtek~~ до окончания работ по развёртыванию ОС
+7. Перезагрузить и дождаться FOGProject меню
+8. Выбрать Quick registration and Inventory для быстрой регистрации устройства в базе данных сервера с FOG
+9. Отключить устройство до выдачи задач от FOG
+
 # Источники
-* https://wiki.fogproject.org/wiki/index.php?title=ProxyDHCP_with_dnsmasq
+* https://wiki.fogproject.org/wiki/index.php?title=ProxyDHCP_with_dnsmasq/
 * https://netplan.readthedocs.io/en/latest/netplan-tutorial/
-* https://www.ipxe.org/cfg/platform
+* https://www.ipxe.org/cfg/platform/
