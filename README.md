@@ -35,13 +35,14 @@ N.B.\
 
 # GIT COMMIT MESSAGES
 ## CODES
-'*FIX:' = UNBROKEN - when something is fixed.\
-'*DEV:' = DEVELOPT - when something continues.\
-'*NEW:' = CREATION - when something is created.\
+'*FIX:' = REPAIRED - when something is fixed.\
+'*DEV:' = DEVELOPD - when something continues.\
+'*NEW:' = PRODUCED - when something is created.\
+'*UTL:' = UTILIZED - when something is removed.\
 '*REF:' = REFACTOR - when something is rearranged.\
-'*OVH:' = OVERHAUL - when something is created anew.
+'*OVH:' = OVERHAUL - when something is created anew.\
 
-Attention chain: (little) FIX -> DEV -> NEW -> REF -> OVH (critical).
+Attention chain: (little) FIX -> DEV -> NEW -> UTL -> REF -> OVH (critical).
 Depends on the chance of breaking a working feature.
 
 ## STRUCTURE
