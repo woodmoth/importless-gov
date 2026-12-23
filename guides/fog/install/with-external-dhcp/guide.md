@@ -25,6 +25,7 @@ PXE Boot ; ~~Realtek~~ Сетевая карта - в загрузочных у�
 9. Отключить устройство до выдачи задач от FOG
 
 # Источники
-* https://wiki.fogproject.org/wiki/index.php?title=ProxyDHCP_with_dnsmasq/
+* https://wiki.fogproject.org/wiki/index.php?title=ProxyDHCP_with_dnsmasq
 * https://netplan.readthedocs.io/en/latest/netplan-tutorial/
+* https://netplan.readthedocs.io/en/latest/netplan-yaml/
 * https://www.ipxe.org/cfg/platform/

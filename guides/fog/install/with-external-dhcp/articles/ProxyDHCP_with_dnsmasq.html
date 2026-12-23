@@ -1,67 +1,137 @@
-Legacy article: 
+<!DOCTYPE html>
+<html class="client-nojs" lang="en" dir="ltr">
 
-[[Using_FOG_with_an_unmodifiable_DHCP_server/_Using_FOG_with_no_DHCP_server]]
+<head>
+   <meta charset="UTF-8" />
+   <title>ProxyDHCP with dnsmasq - FOG Project</title>
+   <script>document.documentElement.className = document.documentElement.className.replace(/(^|\s)client-nojs(\s|$)/, "$1client-js$2");</script>
+   <script>(window.RLQ = window.RLQ || []).push(function () {
+         mw.config.set({ "wgCanonicalNamespace": "", "wgCanonicalSpecialPageName": false, "wgNamespaceNumber": 0, "wgPageName": "ProxyDHCP_with_dnsmasq", "wgTitle": "ProxyDHCP with dnsmasq", "wgCurRevisionId": 12589, "wgRevisionId": 12589, "wgArticleId": 4827, "wgIsArticle": true, "wgIsRedirect": false, "wgAction": "view", "wgUserName": null, "wgUserGroups": ["*"], "wgCategories": [], "wgBreakFrames": false, "wgPageContentLanguage": "en", "wgPageContentModel": "wikitext", "wgSeparatorTransformTable": ["", ""], "wgDigitTransformTable": ["", ""], "wgDefaultDateFormat": "dmy", "wgMonthNames": ["", "January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "wgMonthNamesShort": ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"], "wgRelevantPageName": "ProxyDHCP_with_dnsmasq", "wgRelevantArticleId": 4827, "wgRequestId": "297352889a860d9265ae984d", "wgIsProbablyEditable": false, "wgRelevantPageIsProbablyEditable": false, "wgRestrictionEdit": [], "wgRestrictionMove": [] }); mw.loader.state({ "site.styles": "ready", "noscript": "ready", "user.styles": "ready", "user": "ready", "user.options": "loading", "user.tokens": "loading", "mediawiki.legacy.shared": "ready", "mediawiki.legacy.commonPrint": "ready", "mediawiki.sectionAnchor": "ready", "mediawiki.skinning.interface": "ready", "skins.vector.styles": "ready" }); mw.loader.implement("user.options@0bhc5ha", function ($, jQuery, require, module) { mw.user.options.set([]); }); mw.loader.implement("user.tokens@1w8zrcs", function ($, jQuery, require, module) {
+            mw.user.tokens.set({ "editToken": "+\\", "patrolToken": "+\\", "watchToken": "+\\", "csrfToken": "+\\" });/*@nomin*/
 
-Related articles:
+         }); mw.loader.load(["site", "mediawiki.page.startup", "mediawiki.user", "mediawiki.hidpi", "mediawiki.page.ready", "mediawiki.toc", "mediawiki.searchSuggest", "skins.vector.js"]);
+      });</script>
+   <link rel="stylesheet" href="/wiki/load.php?debug=false&amp;lang=en&amp;modules=mediawiki.legacy.commonPrint%2Cshared%7Cmediawiki.sectionAnchor%7Cmediawiki.skinning.interface%7Cskins.vector.styles&amp;only=styles&amp;skin=vector" />
+   <script async="" src="/wiki/load.php?debug=false&amp;lang=en&amp;modules=startup&amp;only=scripts&amp;skin=vector"></script>
+   <meta name="ResourceLoaderDynamicStyles" content="" />
+   <link rel="stylesheet" href="/wiki/load.php?debug=false&amp;lang=en&amp;modules=site.styles&amp;only=styles&amp;skin=vector" />
+   <meta name="generator" content="MediaWiki 1.30.0" />
+   <link rel="shortcut icon" href="/favicon.ico" />
+   <link rel="search" type="application/opensearchdescription+xml" href="/wiki/opensearch_desc.php" title="FOG Project (en)" />
+   <link rel="EditURI" type="application/rsd+xml" href="https://wiki.fogproject.org/wiki/api.php?action=rsd" />
+   <link rel="alternate" type="application/atom+xml" title="FOG Project Atom feed" href="/wiki/index.php?title=Special:RecentChanges&amp;feed=atom" />
+   <!--[if lt IE 9]><script src="/resources/lib/html5shiv/html5shiv.min.js"></script><![endif]-->
+</head>
 
-[[Modifying existing DHCP server to work with FOG]]
+<body class="mediawiki ltr sitedir-ltr mw-hide-empty-elt ns-0 ns-subject page-ProxyDHCP_with_dnsmasq rootpage-ProxyDHCP_with_dnsmasq skin-vector action-view">
+   <div id="mw-page-base" class="noprint"></div>
+   <div id="mw-head-base" class="noprint"></div>
+   <div id="content" class="mw-body" role="main">
+      <a id="top"></a>
 
-[[BIOS and UEFI Co-Existence]]
+      <div class="mw-indicators mw-body-content">
+      </div>
+      <h1 id="firstHeading" class="firstHeading" lang="en">ProxyDHCP with dnsmasq</h1>
+      <div id="bodyContent" class="mw-body-content">
+         <div id="siteSub" class="noprint">From FOG Project</div>
+         <div id="contentSub"></div>
+         <div id="jump-to-nav" class="mw-jump">
+            Jump to: <a href="#mw-head">navigation</a>, <a href="#p-search">search</a>
+         </div>
+         <div id="mw-content-text" lang="en" dir="ltr" class="mw-content-ltr">
+            <div class="mw-parser-output">
+               <p>Legacy article:
+               </p>
+               <p><a href="/wiki/index.php?title=Using_FOG_with_an_unmodifiable_DHCP_server/_Using_FOG_with_no_DHCP_server" title="Using FOG with an unmodifiable DHCP server/ Using FOG with no DHCP server">Using_FOG_with_an_unmodifiable_DHCP_server/_Using_FOG_with_no_DHCP_server</a>
+               </p>
+               <p>Related articles:
+               </p>
+               <p><a href="/wiki/index.php?title=Modifying_existing_DHCP_server_to_work_with_FOG" title="Modifying existing DHCP server to work with FOG">Modifying existing DHCP server to work with FOG</a>
+               </p>
+               <p><a href="/wiki/index.php?title=BIOS_and_UEFI_Co-Existence" title="BIOS and UEFI Co-Existence">BIOS and UEFI Co-Existence</a>
+               </p>
+               <p><br />
+               </p>
+               <div id="toc" class="toc">
+                  <div class="toctitle">
+                     <h2>Contents</h2>
+                  </div>
+                  <ul>
+                     <li class="toclevel-1 tocsection-1"><a href="#dnsmasq.27s_Roles_in_FOG"><span class="tocnumber">1</span> <span class="toctext">dnsmasq's Roles in FOG</span></a></li>
+                     <li class="toclevel-1 tocsection-2"><a href="#How_ProxyDHCP_works"><span class="tocnumber">2</span> <span class="toctext">How ProxyDHCP works</span></a></li>
+                     <li class="toclevel-1 tocsection-3"><a href="#Install_dnsmasq_on_CentOS_7"><span class="tocnumber">3</span> <span class="toctext">Install dnsmasq on CentOS 7</span></a></li>
+                     <li class="toclevel-1 tocsection-4"><a href="#Advanced_dnsmasq_techniques"><span class="tocnumber">4</span> <span class="toctext">Advanced dnsmasq techniques</span></a>
+                        <ul>
+                           <li class="toclevel-2 tocsection-5"><a href="#Match_filter_troubles"><span class="tocnumber">4.1</span> <span class="toctext">Match filter troubles</span></a></li>
+                        </ul>
+                     </li>
+                     <li class="toclevel-1 tocsection-6"><a href="#Compiling_dnsmasq_2.76_if_you_need_uefi_support"><span class="tocnumber">5</span> <span class="toctext">Compiling dnsmasq 2.76 if you need uefi support</span></a></li>
+                  </ul>
+               </div>
 
-
-= dnsmasq's Roles in FOG =
-
-'''From the perspective of FOG''', dnsmasq is used when there is an existing DHCP service on the network that must continue to be used and cannot be altered to support FOG. dnsmasq is a form of Proxy DHCP. It listens for DHCP requests (from hosts) and responses (from dhcp service). When a request and response is heard, dnsmasq "adds to" the response. For it's role in fog, it adds the next-server and file name options. These are known in Windows as DHCP Options 066 and 067.
-
-Ideal scenarios for dnsmasq include:
-
-*When you are unwilling or unable to turn off DHCP services on a consumer-grade piece of network equipment (such as an ISP-provided device or low-end store purchased device)
-
-*When you are unwilling or unable to run DHCP on your FOG Server.
-
-*When you do not have access or permission to change the DHCP service at your place of employment.
-
-*When changes to your employer's DHCP service may be overly complex to perform.
-
-*When errors made in the configuration of your employer's DHCP service could cause an unwanted, unplanned, or unexpected network outage.
-
-*When you intend your FOG server to be portable.
-
-= How ProxyDHCP works =
-<ol><li>When a PXE client boots up, it sends a DHCP Discover broadcast on the network, which includes a list of information the client would like from the DHCP server, and some information identifying itself as a PXE capable device.</li>
-<li>A regular DHCP server responds with a DHCP Offer, which contains possible values for network settings requested by the client. Usually a possible IP address, subnet mask, router (gateway) address, dns domain name, etc.</li>
-<li>Because the client identified itself as a PXEClient, the proxyDHCP server also responds with a DHCP Offer with additional information, but not IP address info.  It leaves the IP address assigning to the regular DHCP server.  The proxyDHCP server provides the next-server-name and boot file name values, which is used by the client during the upcoming TFTP transaction.</li>
-<li>The PXE Client responds to the DHCP Offer with a DHCP Request, where it officially requests the IP configuration information from the regular DHCP server.</li>
-<li>The regular DHCP server responds back with an ACK (acknowledgement), letting the client know it can use the IP configuration information it requested.</li>
-<li>The client now has its IP configuration information, TFTP Server name, and boot file name and it initiate a TFTP transaction to download the boot file.</li>
-</ol>
-
-
-
-= Install dnsmasq on CentOS 7 =
-
-Reference: [https://forums.fogproject.org/topic/6376/install-dnsmasq-on-centos-7 https://forums.fogproject.org/topic/6376/install-dnsmasq-on-centos-7]
-
-Setting up DNSMasq on Centos 7 is pretty straight forward and can be done in about 10 minutes. 
-
-Use case(s):
-<ol>
-<li>You don't have administrative access to the dhcp server for your subnet/network (such as an ISP run router)</li>
-<li>Your dhcp server is a basic one like what you might find if you use a home class internet router.</li>
-</ol>
-
-Here are the steps needed to setup dnsmasq on your FOG server running under Centos 7
-<ol>
-<li>Ensure that Centos is up to date</li>
-<font color="red">yum upgrade -y</font>
-<li>Install the service</li>
-<font color="red">yum install dnsmasq  -y</font>
-<li>Create a config file for your FOG server</li>
-<font color="red">vi /etc/dnsmasq.d/ltsp.conf</font>
-(hint: I'm old school and use vi exclusively, you may use what ever editor you choose)
-<li>Paste in the following settings</li>
-
-<pre>
+               <h1><span class="mw-headline" id="dnsmasq.27s_Roles_in_FOG">dnsmasq's Roles in FOG</span></h1>
+               <p><b>From the perspective of FOG</b>, dnsmasq is used when there is an existing DHCP service on the network that must continue to be used and cannot be altered to support FOG. dnsmasq is a form of Proxy DHCP. It listens for DHCP requests (from hosts) and responses (from dhcp service). When a request and response is heard, dnsmasq "adds to" the response. For it's role in fog, it adds the next-server and file name options. These are known in Windows as DHCP Options 066 and 067.
+               </p>
+               <p>Ideal scenarios for dnsmasq include:
+               </p>
+               <ul>
+                  <li>When you are unwilling or unable to turn off DHCP services on a consumer-grade piece of network equipment (such as an ISP-provided device or low-end store purchased device)</li>
+               </ul>
+               <ul>
+                  <li>When you are unwilling or unable to run DHCP on your FOG Server.</li>
+               </ul>
+               <ul>
+                  <li>When you do not have access or permission to change the DHCP service at your place of employment.</li>
+               </ul>
+               <ul>
+                  <li>When changes to your employer's DHCP service may be overly complex to perform.</li>
+               </ul>
+               <ul>
+                  <li>When errors made in the configuration of your employer's DHCP service could cause an unwanted, unplanned, or unexpected network outage.</li>
+               </ul>
+               <ul>
+                  <li>When you intend your FOG server to be portable.</li>
+               </ul>
+               <h1><span class="mw-headline" id="How_ProxyDHCP_works">How ProxyDHCP works</span></h1>
+               <ol>
+                  <li>When a PXE client boots up, it sends a DHCP Discover broadcast on the network, which includes a list of information the client would like from the DHCP server, and some information identifying itself as a PXE capable device.</li>
+                  <li>A regular DHCP server responds with a DHCP Offer, which contains possible values for network settings requested by the client. Usually a possible IP address, subnet mask, router (gateway) address, dns domain name, etc.</li>
+                  <li>Because the client identified itself as a PXEClient, the proxyDHCP server also responds with a DHCP Offer with additional information, but not IP address info. It leaves the IP address assigning to the regular DHCP server. The proxyDHCP server provides the next-server-name and boot file name values, which is used by the client during the upcoming TFTP transaction.</li>
+                  <li>The PXE Client responds to the DHCP Offer with a DHCP Request, where it officially requests the IP configuration information from the regular DHCP server.</li>
+                  <li>The regular DHCP server responds back with an ACK (acknowledgement), letting the client know it can use the IP configuration information it requested.</li>
+                  <li>The client now has its IP configuration information, TFTP Server name, and boot file name and it initiate a TFTP transaction to download the boot file.</li>
+               </ol>
+               <p><br />
+               </p>
+               <h1><span class="mw-headline" id="Install_dnsmasq_on_CentOS_7">Install dnsmasq on CentOS 7</span></h1>
+               <p>Reference: <a rel="nofollow" class="external free" href="https://forums.fogproject.org/topic/6376/install-dnsmasq-on-centos-7">https://forums.fogproject.org/topic/6376/install-dnsmasq-on-centos-7</a>
+               </p>
+               <p>Setting up DNSMasq on Centos 7 is pretty straight forward and can be done in about 10 minutes.
+               </p>
+               <p>Use case(s):
+               </p>
+               <ol>
+                  <li>You don't have administrative access to the dhcp server for your subnet/network (such as an ISP run router)</li>
+                  <li>Your dhcp server is a basic one like what you might find if you use a home class internet router.</li>
+               </ol>
+               <p>Here are the steps needed to setup dnsmasq on your FOG server running under Centos 7
+               </p>
+               <ol>
+                  <li>Ensure that Centos is up to date</li>
+                  <p>
+                     <font color="red">yum upgrade -y</font>
+                  </p>
+                  <li>Install the service</li>
+                  <p>
+                     <font color="red">yum install dnsmasq -y</font>
+                  </p>
+                  <li>Create a config file for your FOG server</li>
+                  <p>
+                     <font color="red">vi /etc/dnsmasq.d/ltsp.conf</font>
+                     (hint: I'm old school and use vi exclusively, you may use what ever editor you choose)
+                  </p>
+                  <li>Paste in the following settings</li>
+                  <pre>
 # Don't function as a DNS server:
 port=0
 
@@ -72,7 +142,7 @@ log-dhcp
 tftp-root=/tftpboot
 
 # The boot filename, Server name, Server Ip Address
-dhcp-boot=undionly.kpxe,,<fog_server_IP>
+dhcp-boot=undionly.kpxe,,&lt;fog_server_IP&gt;
 
 # Disable re-use of the DHCP servername and filename fields as extra
 # option space. That's to avoid confusing some old or broken DHCP clients.
@@ -85,9 +155,9 @@ dhcp-vendorclass=UEFI,PXEClient:Arch:00007
 dhcp-vendorclass=UEFI64,PXEClient:Arch:00009
 
 # Set the boot file name based on the matching tag from the vendor class (above)
-dhcp-boot=net:UEFI32,i386-efi/ipxe.efi,,<fog_server_IP>
-dhcp-boot=net:UEFI,ipxe.efi,,<fog_server_IP>
-dhcp-boot=net:UEFI64,ipxe.efi,,<fog_server_IP>
+dhcp-boot=net:UEFI32,i386-efi/ipxe.efi,,&lt;fog_server_IP&gt;
+dhcp-boot=net:UEFI,ipxe.efi,,&lt;fog_server_IP&gt;
+dhcp-boot=net:UEFI64,ipxe.efi,,&lt;fog_server_IP&gt;
 
 # PXE menu.  The first part is the text displayed to the user.  The second is the timeout, in seconds.
 pxe-prompt="Booting FOG Client", 1
@@ -99,40 +169,42 @@ pxe-service=X86PC, "Boot to FOG", undionly.kpxe
 pxe-service=X86-64_EFI, "Boot to FOG UEFI", ipxe.efi
 pxe-service=BC_EFI, "Boot to FOG UEFI PXE-BC", ipxe.efi
 
-dhcp-range=<fog_server_ip>,proxy
+dhcp-range=&lt;fog_server_ip&gt;,proxy
 </pre>
-
-'''You must update the <fog_server_ip> values with the exact IP address of your FOG server.'''
-<li>Restart the dnsmasq service</li>
-<font color="red">systemctl restart  dnsmasq.service</font>
-<li>Then ensure dnsmasq service starts on each boot.</li> 
-<font color="red">systemctl enable dnsmasq.service</font>
-</ol>
-
-For the copy and paste people like me here is the concise version. 
-
-<pre>
+                  <p><b>You must update the &lt;fog_server_ip&gt; values with the exact IP address of your FOG server.</b>
+                  </p>
+                  <li>Restart the dnsmasq service</li>
+                  <p>
+                     <font color="red">systemctl restart dnsmasq.service</font>
+                  </p>
+                  <li>Then ensure dnsmasq service starts on each boot.</li>
+                  <p>
+                     <font color="red">systemctl enable dnsmasq.service</font>
+                  </p>
+               </ol>
+               <p>For the copy and paste people like me here is the concise version.
+               </p>
+               <pre>
 yum upgrade -y
 yum install dnsmasq -y
 vi /etc/dnsmasq.d/ltsp.conf
-<insert text>
-<update settings in text>
+&lt;insert text&gt;
+&lt;update settings in text&gt;
 
 systemctl restart  dnsmasq.service
 systemctl enable dnsmasq.service
 </pre>
-
-= Advanced dnsmasq techniques =
-
-Reference: [https://forums.fogproject.org/topic/8726/advanced-dnsmasq-techniques https://forums.fogproject.org/topic/8726/advanced-dnsmasq-techniques]
-
-Now lets say we have a computer that will not boot with the default ipxe.efi file, but instead we need the alternate intel.efi boot kernel. We'll add some dynamics to our above script so that for all computers except for our specific model ipxe.efi is sent to the client and when we pxe boot our specific client intel.efi is sent to just that computer. 
-
-<font color="red">I do have to post a caveat here. The uuid field "should" represent the device type for the model and not the unique and individual device (we could use the mac address for that). I have not tested like model computers to see if the uuid is an exact match. I do see references to that this field contains two parts the uuid and guid bits. We may need to parse those if I find that these numbers are not model specific.</font>
-
-In the script above we're going to add a new pattern match test just under the vendor class match. Modify the above script to look similar to this snippet. 
-
-<pre>
+               <h1><span class="mw-headline" id="Advanced_dnsmasq_techniques">Advanced dnsmasq techniques</span></h1>
+               <p>Reference: <a rel="nofollow" class="external free" href="https://forums.fogproject.org/topic/8726/advanced-dnsmasq-techniques">https://forums.fogproject.org/topic/8726/advanced-dnsmasq-techniques</a>
+               </p>
+               <p>Now lets say we have a computer that will not boot with the default ipxe.efi file, but instead we need the alternate intel.efi boot kernel. We'll add some dynamics to our above script so that for all computers except for our specific model ipxe.efi is sent to the client and when we pxe boot our specific client intel.efi is sent to just that computer.
+               </p>
+               <p>
+                  <font color="red">I do have to post a caveat here. The uuid field "should" represent the device type for the model and not the unique and individual device (we could use the mac address for that). I have not tested like model computers to see if the uuid is an exact match. I do see references to that this field contains two parts the uuid and guid bits. We may need to parse those if I find that these numbers are not model specific.</font>
+               </p>
+               <p>In the script above we're going to add a new pattern match test just under the vendor class match. Modify the above script to look similar to this snippet.
+               </p>
+               <pre>
 # inspect the vendor class string and match the text to set the tag
 dhcp-vendorclass=BIOS,PXEClient:Arch:00000
 dhcp-vendorclass=UEFI32,PXEClient:Arch:00006
@@ -143,28 +215,25 @@ dhcp-vendorclass=UEFI64,PXEClient:Arch:00009
 # a pxe boot session of this target computer
 dhcp-match=set:e6230,97,00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a:58:31
 </pre>
-
-What this dhcp-match command does is set the flag e6230 to TRUE if dhcp option 97 {uuid/guid client identifier} if the data matches "00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a:58:31" now if we determine a sub section of this uuid field is sufficient to identifiy the client we could shorten this pattern match to let say "00:44:45:4c:4c:38:00:10:36" if this properly identifies the e6230 (I simply don't know as of now).
-
-Now that we have the match command we need to do something with that match. That is where the next line comes in. We'll add another dncp-boot line. First I'll mention a dhcp-boot line that we are NOT going to use and why. This line is close to what we want in the file config file
-
-<pre>
+               <p>What this dhcp-match command does is set the flag e6230 to TRUE if dhcp option 97 {uuid/guid client identifier} if the data matches "00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a:58:31" now if we determine a sub section of this uuid field is sufficient to identifiy the client we could shorten this pattern match to let say "00:44:45:4c:4c:38:00:10:36" if this properly identifies the e6230 (I simply don't know as of now).
+               </p>
+               <p>Now that we have the match command we need to do something with that match. That is where the next line comes in. We'll add another dncp-boot line. First I'll mention a dhcp-boot line that we are NOT going to use and why. This line is close to what we want in the file config file
+               </p>
+               <pre>
 dhcp-boot=tag:e6230,intel.efi,192.168.112.24 192.168.112.24
 </pre>
-
-To decode this line there is a conditional test (if (tag:e6230 == true) then Send "intel.efi" from the following tftp server 192.168.112.24. So if our pattern matches above and set the tag e6230 true then send intel.efi. 
-
-The reason why we '''don't want to use this one''' is because it will match as long as the uuid is the same. This means that the intel.efi boot file name will be sent if the computer is in uefi mode as well as bios (legacy) mode. To correct this behavior we'll add another conditional test which creates an AND condition. What we want is to send the intel.efi file name if e6230 and UEFI flags are set. This dhcp-boot line would look like this: 
-
-<pre>
+               <p>To decode this line there is a conditional test (if (tag:e6230 == true) then Send "intel.efi" from the following tftp server 192.168.112.24. So if our pattern matches above and set the tag e6230 true then send intel.efi.
+               </p>
+               <p>The reason why we <b>don't want to use this one</b> is because it will match as long as the uuid is the same. This means that the intel.efi boot file name will be sent if the computer is in uefi mode as well as bios (legacy) mode. To correct this behavior we'll add another conditional test which creates an AND condition. What we want is to send the intel.efi file name if e6230 and UEFI flags are set. This dhcp-boot line would look like this:
+               </p>
+               <pre>
 dhcp-boot=tag:UEFI,tag:e6230, intel.efi, 192.168.112.24, 192.168.112.24
 </pre>
-
-So this line will match when the UEFI tag is true (set by the vendor class match of "dhcp-vendorclass=UEFI,PXEClient:Arch:00007") and the e6230 tage is true. 
-
-Remember I said above the order of the dhcp-boot lines appear to be important. The last match will win so we want to place this new dhcp-boot line at the bottom of the list. Adding this line in will make our total ltsp config file look like this. 
-
-<pre>
+               <p>So this line will match when the UEFI tag is true (set by the vendor class match of "dhcp-vendorclass=UEFI,PXEClient:Arch:00007") and the e6230 tage is true.
+               </p>
+               <p>Remember I said above the order of the dhcp-boot lines appear to be important. The last match will win so we want to place this new dhcp-boot line at the bottom of the list. Adding this line in will make our total ltsp config file look like this.
+               </p>
+               <pre>
 port=0
 
 # Log lots of extra information about DHCP transactions.
@@ -203,39 +272,36 @@ pxe-prompt="Booting FOG Client", 1
 
 dhcp-range=192.168.112.24,proxy
 </pre>
-
-Save the file and exit out of the editor. Then restart the dnsmasq service. 
-
-<font color="red">Its been a while since I posted this. This knowledge here and above has been gleaned from some google-fu searches and trial and error (the hacker's way) to come up with the above. I'm sure much of this thread is inaccurate and the rest is completely wrong. This information is content that I've been able to compile of the past 2 days of testing. If you discover any information is inaccurate in this thread, please DM me and I'll integrate it into this document.</font>
-
-An interesting fact I found while researching the dhcp-match command for dhcp option 97. For the dell computers the uuid string of '00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a:58:31" If you discount the first 8 bits [00] (i.e just look at. 44:45:4c:4c) that spells dell in hex ascii.
-
-== Match filter troubles ==
-
-This last post is about the troubles I had when trying to build the match filter. I knew from past experieences that there was a uuid field and that data was sent with the initial dhcp request. I first saw this information when you pxe boot a target computer in bios (legacy) mode. It is displayed on the screen with the dhcp server's address, target computer's IP, netmask and gateway information. But usually it flies off the screen so quick its hard to document since its so long. 
-
-I did a little research on this dhcp option ( 97  client-identifier ) field and this is what I found in the RFQ that describes these dhcp fields. Here is a snippet of the rfq (note this is not my intellectual property only a reprint from the original RFC-4361 https://tools.ietf.org/html/rfc4361)
-
-<pre>
+               <p>Save the file and exit out of the editor. Then restart the dnsmasq service.
+               </p>
+               <p>
+                  <font color="red">Its been a while since I posted this. This knowledge here and above has been gleaned from some google-fu searches and trial and error (the hacker's way) to come up with the above. I'm sure much of this thread is inaccurate and the rest is completely wrong. This information is content that I've been able to compile of the past 2 days of testing. If you discover any information is inaccurate in this thread, please DM me and I'll integrate it into this document.</font>
+               </p>
+               <p>An interesting fact I found while researching the dhcp-match command for dhcp option 97. For the dell computers the uuid string of '00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a:58:31" If you discount the first 8 bits [00] (i.e just look at. 44:45:4c:4c) that spells dell in hex ascii.
+               </p>
+               <h2><span class="mw-headline" id="Match_filter_troubles">Match filter troubles</span></h2>
+               <p>This last post is about the troubles I had when trying to build the match filter. I knew from past experieences that there was a uuid field and that data was sent with the initial dhcp request. I first saw this information when you pxe boot a target computer in bios (legacy) mode. It is displayed on the screen with the dhcp server's address, target computer's IP, netmask and gateway information. But usually it flies off the screen so quick its hard to document since its so long.
+               </p>
+               <p>I did a little research on this dhcp option ( 97 client-identifier ) field and this is what I found in the RFQ that describes these dhcp fields. Here is a snippet of the rfq (note this is not my intellectual property only a reprint from the original RFC-4361 <a rel="nofollow" class="external free" href="https://tools.ietf.org/html/rfc4361">https://tools.ietf.org/html/rfc4361</a>)
+               </p>
+               <pre>
    DHCPv4 clients that support more than one network interface SHOULD
    use the same DUID on every interface.  DHCPv4 clients that support
    more than one network interface SHOULD use a different IAID on each
    interface.
 </pre>
-
-I did have some trouble getting the pattern match just right (inserted correctly below). 
-
-<pre>
+               <p>I did have some trouble getting the pattern match just right (inserted correctly below).
+               </p>
+               <pre>
 dhcp-match=set:e6230,97,00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a:58:31
 </pre>
-
-My first attempt at the text to match came from the dhcp request in wireshark. This dhcp option 97 was presented as "4c:4c:45:44:00:38:36:10:80:4e:c4:c0:4f:4a:58:31" in wireshark. So I pasted that into the dhcp-match and the match failed so the action never fired. (!!). Looking now at the raw data wireshark presented the proper information, according to the RFC, was in the dhcp packet it was not just presented on the screen. 
-
-SO I knew the log-dhcp option was set in the dnsmasq file, I checked the /var/log/syslog file and there was all of the dhcp information I was searching for, except... the dhcp option 97 line conained "00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a..." ( !! ) its incomplete!
-
-So being the hacker I am I merged the information from wireshark with the information from the dnsmasq log to produce the final match filter. 
-
-<pre>
+               <p>My first attempt at the text to match came from the dhcp request in wireshark. This dhcp option 97 was presented as "4c:4c:45:44:00:38:36:10:80:4e:c4:c0:4f:4a:58:31" in wireshark. So I pasted that into the dhcp-match and the match failed so the action never fired. (!!). Looking now at the raw data wireshark presented the proper information, according to the RFC, was in the dhcp packet it was not just presented on the screen.
+               </p>
+               <p>SO I knew the log-dhcp option was set in the dnsmasq file, I checked the /var/log/syslog file and there was all of the dhcp information I was searching for, except... the dhcp option 97 line conained "00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a..." (&#160;!! ) its incomplete!
+               </p>
+               <p>So being the hacker I am I merged the information from wireshark with the information from the dnsmasq log to produce the final match filter.
+               </p>
+               <pre>
 #From wireshark
    4c:4c:45:44:00:38:36:10:80:4e:c4:c0:4f:4a:58:31
 #From syslog
@@ -244,105 +310,106 @@ So being the hacker I am I merged the information from wireshark with the inform
 #Produced
 00:44:45:4c:4c:38:00:10:36:80:4e:c4:c0:4f:4a:58:31
 </pre>
-
-<font color="red">Looking at it now I'm not even sure why it worked. I know the UUID/IAD is constructed with two parts. And based on the number from wireshark I can see there is a big endian little endian thing going on for the UUID. but that doesn't explain how the IAD part is correct.</font>
-
-I'm not sure where the 00: prefix comes from the number too. I know the first 4 letters should spell dell for dell computers. If you watch the bios boot screen you can see the UUID number presented there is something like 44454c4c4544-0038-3610-804ec4c04f4a5831 (hint it goes very fast), but you can see lines up with what dnsmasq reported minus the leading 00. It would be interesting to know how dell decides on the UUID for a specific model. I'm sure there is some encoding going on.
-
-= Compiling dnsmasq 2.76 if you need uefi support =
-
-Reference: [https://forums.fogproject.org/topic/8725/compiling-dnsmasq-2-76-if-you-need-uefi-support https://forums.fogproject.org/topic/8725/compiling-dnsmasq-2-76-if-you-need-uefi-support]
-
-There has been a brilliant bit of code added to dnsmasq 2.76 (May 2016) to provide / fix support for sending uefi boot information to uefi systems. As of now most up to date Linux Distros have this version of dnsmasq available for install.
-
-In this tutorial I'll outline the steps required to compile and install this latest version of dnsmasq for common distributions of linux. I don't have access to every version and/or flavor so I'll only document what I've personally perform. I would encourage other, that can, document their experiences here with flavors/versions of linux that I don't cover.
-
-Before you compile this updated version of dnsmasq be sure that you install the version of dnsmasq from your linux distributions, package repository. This way you will be sure that all of the supporting scripts and dependences have been installed. In the steps below we will just replace the dnsmasq binary with the latest compiled version.
-
-
-'''Ubuntu 16.04 LTS based systems'''
-
-Build system: Mint 18 x64 (Based on Ubuntu 16.04 LTS)
-(note the following instructions worked perfectly for Raspbian Jessie which is Debian based)
-
-<ol>
-<li>First we need to setup our build environment</li>
-
-<pre>
+               <p>
+                  <font color="red">Looking at it now I'm not even sure why it worked. I know the UUID/IAD is constructed with two parts. And based on the number from wireshark I can see there is a big endian little endian thing going on for the UUID. but that doesn't explain how the IAD part is correct.</font>
+               </p>
+               <p>I'm not sure where the 00: prefix comes from the number too. I know the first 4 letters should spell dell for dell computers. If you watch the bios boot screen you can see the UUID number presented there is something like 44454c4c4544-0038-3610-804ec4c04f4a5831 (hint it goes very fast), but you can see lines up with what dnsmasq reported minus the leading 00. It would be interesting to know how dell decides on the UUID for a specific model. I'm sure there is some encoding going on.
+               </p>
+               <h1><span class="mw-headline" id="Compiling_dnsmasq_2.76_if_you_need_uefi_support">Compiling dnsmasq 2.76 if you need uefi support</span></h1>
+               <p>Reference: <a rel="nofollow" class="external free" href="https://forums.fogproject.org/topic/8725/compiling-dnsmasq-2-76-if-you-need-uefi-support">https://forums.fogproject.org/topic/8725/compiling-dnsmasq-2-76-if-you-need-uefi-support</a>
+               </p>
+               <p>There has been a brilliant bit of code added to dnsmasq 2.76 (May 2016) to provide / fix support for sending uefi boot information to uefi systems. As of now most up to date Linux Distros have this version of dnsmasq available for install.
+               </p>
+               <p>In this tutorial I'll outline the steps required to compile and install this latest version of dnsmasq for common distributions of linux. I don't have access to every version and/or flavor so I'll only document what I've personally perform. I would encourage other, that can, document their experiences here with flavors/versions of linux that I don't cover.
+               </p>
+               <p>Before you compile this updated version of dnsmasq be sure that you install the version of dnsmasq from your linux distributions, package repository. This way you will be sure that all of the supporting scripts and dependences have been installed. In the steps below we will just replace the dnsmasq binary with the latest compiled version.
+               </p>
+               <p><br />
+                  <b>Ubuntu 16.04 LTS based systems</b>
+               </p>
+               <p>Build system: Mint 18 x64 (Based on Ubuntu 16.04 LTS)
+                  (note the following instructions worked perfectly for Raspbian Jessie which is Debian based)
+               </p>
+               <ol>
+                  <li>First we need to setup our build environment</li>
+                  <pre>
 sudo apt-get update
 
 sudo apt-get install build-essential
 
 sudo apt-get install -y wget libdbus-1-dev libnetfilter-conntrack-dev idn libidn11-dev nettle-dev libval-dev dnssec-tools 
 </pre>
-
-<li>Next we'll get the source code for dnsmasq 2.76</li>
-
-<pre>
+                  <li>Next we'll get the source code for dnsmasq 2.76</li>
+                  <pre>
 wget http://www.thekelleys.org.uk/dnsmasq/dnsmasq-2.76.tar.gz
 </pre>
-
-<li>Extract the source code from the tar file</li>
-<font color="red">tar -zxf dnsmasq-2.76.tar.gz</font>
-<li>Change into the dnsmasq build directory</li>
-<font color="red">cd dnsmasq-2.76</font>
-<li>Lets update a few settings in the config file. I know there are other ways to go about this with command line switches, but I didn't</li>
-<font color="red">sudo vi src/config.h</font>
-<li>Find this section</li>
-
-<pre>
+                  <li>Extract the source code from the tar file</li>
+                  <p>
+                     <font color="red">tar -zxf dnsmasq-2.76.tar.gz</font>
+                  </p>
+                  <li>Change into the dnsmasq build directory</li>
+                  <p>
+                     <font color="red">cd dnsmasq-2.76</font>
+                  </p>
+                  <li>Lets update a few settings in the config file. I know there are other ways to go about this with command line switches, but I didn't</li>
+                  <p>
+                     <font color="red">sudo vi src/config.h</font>
+                  </p>
+                  <li>Find this section</li>
+                  <pre>
 /* #define HAVE_LUASCRIPT */
 /* #define HAVE_DBUS */
 /* #define HAVE_IDN */
 /* #define HAVE_CONNTRACK */
 /* #define HAVE_DNSSEC */
 </pre>
-
-<li>Paste in these settings just below the above text</li>
-
-<pre>
+                  <li>Paste in these settings just below the above text</li>
+                  <pre>
 #define HAVE_DBUS
 #define HAVE_IDN
 #define HAVE_IDN_STATIC
 #define HAVE_CONNTRACK
 #define HAVE_DNSSEC
 </pre>
-
-<li>Save and exit the config.h file</li>
-<li>We need to see where the current dnsmasq file is located. (NOTE: Please be sure that dnsmasq has already been installed in your linux distribution to ensure all of the dependences have been installed before we proceed)</li>
-<font color="red">which dnsmasq</font>
-<li>This command should respond with something like this:</li>
-
-<pre>
+                  <li>Save and exit the config.h file</li>
+                  <li>We need to see where the current dnsmasq file is located. (NOTE: Please be sure that dnsmasq has already been installed in your linux distribution to ensure all of the dependences have been installed before we proceed)</li>
+                  <p>
+                     <font color="red">which dnsmasq</font>
+                  </p>
+                  <li>This command should respond with something like this:</li>
+                  <pre>
 # which dnsmasq
 /usr/sbin/dnsmasq
 </pre>
-
-<li>The key bit of info here is that dnsmasq is installed in '''/usr/sbin'''. What we need to do is tell the install script to not place the dnsmasq files in the default location (according to dnsmasq of /usr/local/sbin) but to place the files where the distribution dnsmasq put them (/usr/sbin). SO in this case we want to overwrite the dnsmasq binary in /usr/sbin. To do this we need to update the prefix variable in the Makefile (compiler instruction file)</li>
-<li>Since we know where dnsmasq is now, lets go and update the Makefile to reflect the location where we dnsmasq installed</li>
-<font color="red">sudo vi Makefile</font>
-<li>Search for this line and change</li>
-
-<pre>
+                  <li>The key bit of info here is that dnsmasq is installed in <b>/usr/sbin</b>. What we need to do is tell the install script to not place the dnsmasq files in the default location (according to dnsmasq of /usr/local/sbin) but to place the files where the distribution dnsmasq put them (/usr/sbin). SO in this case we want to overwrite the dnsmasq binary in /usr/sbin. To do this we need to update the prefix variable in the Makefile (compiler instruction file)</li>
+                  <li>Since we know where dnsmasq is now, lets go and update the Makefile to reflect the location where we dnsmasq installed</li>
+                  <p>
+                     <font color="red">sudo vi Makefile</font>
+                  </p>
+                  <li>Search for this line and change</li>
+                  <pre>
 PREFIX        = /usr/local
 # To this
 PREFIX        = /usr
 </pre>
-
-<li>Save and exit out of the Makefile</li>
-<li>Lets backup the original dnsmasq executable just in case...</li>
-<font color="red">sudo cp /usr/sbin/dnsmasq /usr/sbin/dnsmasq.old</font>
-<li>Ok here's where we create and install the latest version of dnsmasq</li>
-<font color="red">sudo make install</font>
-
-At this point the compiler will dig through the source code and compile the dnsmasq program. Hopefully it will compile and install without errors. 
-
-<li>Once the install is done lets ensure that the right version of dnsmasq is found first in the search path.</li>
-<li>Key in the following</li>
-<font color="red">dnsmasq -v</font>
-The output should look like this: 
-
-<pre>
+                  <li>Save and exit out of the Makefile</li>
+                  <li>Lets backup the original dnsmasq executable just in case...</li>
+                  <p>
+                     <font color="red">sudo cp /usr/sbin/dnsmasq /usr/sbin/dnsmasq.old</font>
+                  </p>
+                  <li>Ok here's where we create and install the latest version of dnsmasq</li>
+                  <p>
+                     <font color="red">sudo make install</font>
+                  </p>
+                  <p>At this point the compiler will dig through the source code and compile the dnsmasq program. Hopefully it will compile and install without errors.
+                  </p>
+                  <li>Once the install is done lets ensure that the right version of dnsmasq is found first in the search path.</li>
+                  <li>Key in the following</li>
+                  <p>
+                     <font color="red">dnsmasq -v</font>
+                     The output should look like this:
+                  </p>
+                  <pre>
 Dnsmasq version 2.76  Copyright (c) 2000-2016 Simon Kelley
 Compile time options: IPv6 GNU-getopt DBus no-i18n IDN DHCP DHCPv6 no-Lua TFTP conntrack ipset auth DNSSEC loop-detect inotify
 
@@ -350,10 +417,193 @@ This software comes with ABSOLUTELY NO WARRANTY.
 Dnsmasq is free software, and you are welcome to redistribute it
 under the terms of the GNU General Public License, version 2 or 3.
 </pre>
+                  <li>Ensure the version displays 2.76 if so you are all set</li>
+                  <li>The last and final step is to ensure that the application runs when the service is called.</li>
+                  <p>
+                     <font color="red">sudo service dnsmasq restart</font>
+                  </p>
+                  <li>If the service starts correctly (no errors) then you're done.</li>
+                  <li>If you question if dnsmasq is running the proper version you can always inspect /var/log/syslog for any dnsmasq error messages.</li>
+               </ol>
 
-<li>Ensure the version displays 2.76 if so you are all set</li>
-<li>The last and final step is to ensure that the application runs when the service is called.</li>
-<font color="red">sudo service dnsmasq restart</font>
-<li>If the service starts correctly (no errors) then you're done.</li>
-<li>If you question if dnsmasq is running the proper version you can always inspect /var/log/syslog for any dnsmasq error messages.</li>
-</ol>
+               <!-- 
+NewPP limit report
+Cached time: 20261223080950
+Cache expiry: 86400
+Dynamic content: false
+CPU time usage: 0.014 seconds
+Real time usage: 0.015 seconds
+Preprocessor visited node count: 142/1000000
+Preprocessor generated node count: 382/1000000
+Post‐expand include size: 0/2097152 bytes
+Template argument size: 0/2097152 bytes
+Highest expansion depth: 2/40
+Expensive parser function count: 0/100
+-->
+               <!--
+Transclusion expansion time report (%,ms,calls,template)
+100.00%    0.000      1 -total
+-->
+            </div>
+            <!-- Saved in parser cache with key fogwiki:pcache:idhash:4827-0!canonical and timestamp 20261223080950 and revision id 12589
+ -->
+         </div>
+         <div class="printfooter">
+            Retrieved from "<a dir="ltr" href="https://wiki.fogproject.org/wiki/index.php?title=ProxyDHCP_with_dnsmasq&amp;oldid=12589">https://wiki.fogproject.org/wiki/index.php?title=ProxyDHCP_with_dnsmasq&amp;oldid=12589</a>" </div>
+         <div id="catlinks" class="catlinks catlinks-allhidden" data-mw="interface"></div>
+         <div class="visualClear"></div>
+      </div>
+   </div>
+   <div id="mw-navigation">
+      <h2>Navigation menu</h2>
+
+      <div id="mw-head">
+         <div id="p-personal" role="navigation" class="" aria-labelledby="p-personal-label">
+            <h3 id="p-personal-label">Personal tools</h3>
+            <ul>
+               <li id="pt-login"><a href="/wiki/index.php?title=Special:UserLogin&amp;returnto=ProxyDHCP+with+dnsmasq" title="You are encouraged to log in; however, it is not mandatory [o]" accesskey="o">Log in</a></li>
+            </ul>
+         </div>
+         <div id="left-navigation">
+            <div id="p-namespaces" role="navigation" class="vectorTabs" aria-labelledby="p-namespaces-label">
+               <h3 id="p-namespaces-label">Namespaces</h3>
+               <ul>
+                  <li id="ca-nstab-main" class="selected"><span><a href="/wiki/index.php?title=ProxyDHCP_with_dnsmasq" title="View the content page [c]" accesskey="c">Page</a></span></li>
+                  <li id="ca-talk" class="new"><span><a href="/wiki/index.php?title=Talk:ProxyDHCP_with_dnsmasq&amp;action=edit&amp;redlink=1" rel="discussion" title="Discussion about the content page [t]" accesskey="t">Discussion</a></span></li>
+               </ul>
+            </div>
+            <div id="p-variants" role="navigation" class="vectorMenu emptyPortlet" aria-labelledby="p-variants-label">
+               <h3 id="p-variants-label">
+                  <span>Variants</span>
+               </h3>
+
+               <div class="menu">
+                  <ul>
+                  </ul>
+               </div>
+            </div>
+         </div>
+         <div id="right-navigation">
+            <div id="p-views" role="navigation" class="vectorTabs" aria-labelledby="p-views-label">
+               <h3 id="p-views-label">Views</h3>
+               <ul>
+                  <li id="ca-view" class="selected"><span><a href="/wiki/index.php?title=ProxyDHCP_with_dnsmasq">Read</a></span></li>
+                  <li id="ca-viewsource"><span><a href="/wiki/index.php?title=ProxyDHCP_with_dnsmasq&amp;action=edit" title="This page is protected.&#10;You can view its source [e]" accesskey="e">View source</a></span></li>
+                  <li id="ca-history" class="collapsible"><span><a href="/wiki/index.php?title=ProxyDHCP_with_dnsmasq&amp;action=history" title="Past revisions of this page [h]" accesskey="h">View history</a></span></li>
+               </ul>
+            </div>
+            <div id="p-cactions" role="navigation" class="vectorMenu emptyPortlet" aria-labelledby="p-cactions-label">
+               <h3 id="p-cactions-label"><span>More</span></h3>
+
+               <div class="menu">
+                  <ul>
+                  </ul>
+               </div>
+            </div>
+            <div id="p-search" role="search">
+               <h3>
+                  <label for="searchInput">Search</label>
+               </h3>
+
+               <form action="/wiki/index.php" id="searchform">
+                  <div id="simpleSearch">
+                     <input type="search" name="search" placeholder="Search FOG Project" title="Search FOG Project [f]" accesskey="f" id="searchInput" /><input type="hidden" value="Special:Search" name="title" /><input type="submit" name="fulltext" value="Search" title="Search the pages for this text" id="mw-searchButton" class="searchButton mw-fallbackSearchButton" /><input type="submit" name="go" value="Go" title="Go to a page with this exact name if it exists" id="searchButton" class="searchButton" />
+                  </div>
+               </form>
+            </div>
+         </div>
+      </div>
+      <div id="mw-panel">
+         <div id="p-logo" role="banner"><a class="mw-wiki-logo" href="/wiki/index.php?title=Main_Page" title="Visit the main page"></a></div>
+         <div class="portal" role="navigation" id='p-navigation' aria-labelledby='p-navigation-label'>
+            <h3 id='p-navigation-label'>Navigation</h3>
+
+            <div class="body">
+               <ul>
+                  <li id="n-mainpage"><a href="/wiki/index.php?title=Main_Page" title="Visit the main page [z]" accesskey="z">Main Page</a></li>
+                  <li id="n-FOG-Homepage"><a href="http://freeghost.sf.net" rel="nofollow">FOG Homepage</a></li>
+                  <li id="n-recentchanges"><a href="/wiki/index.php?title=Special:RecentChanges" title="A list of recent changes in the wiki [r]" accesskey="r">Recent changes</a></li>
+                  <li id="n-Credits"><a href="/wiki/index.php?title=Credits">Credits</a></li>
+               </ul>
+            </div>
+         </div>
+         <div class="portal" role="navigation" id='p-Documentation' aria-labelledby='p-Documentation-label'>
+            <h3 id='p-Documentation-label'>Documentation</h3>
+
+            <div class="body">
+               <ul>
+                  <li id="n-FOG-User-Guide"><a href="/wiki/index.php?title=FOGUserGuide">FOG User Guide</a></li>
+                  <li id="n-Managing-Fog"><a href="/wiki/index.php?title=Managing_FOG">Managing Fog</a></li>
+                  <li id="n-Working-Hardware"><a href="/wiki/index.php?title=WorkingDevices">Working Hardware</a></li>
+                  <li id="n-Problematic-Devices"><a href="/wiki/index.php?title=ProblematicDevices">Problematic Devices</a></li>
+               </ul>
+            </div>
+         </div>
+         <div class="portal" role="navigation" id='p-FAQs_.2F_Troubleshooting' aria-labelledby='p-FAQs_.2F_Troubleshooting-label'>
+            <h3 id='p-FAQs_.2F_Troubleshooting-label'>FAQs / Troubleshooting</h3>
+
+            <div class="body">
+               <ul>
+                  <li id="n-Knowledge-Base"><a href="/wiki/index.php?title=Knowledge_Base">Knowledge Base</a></li>
+               </ul>
+            </div>
+         </div>
+         <div class="portal" role="navigation" id='p-Other_Information' aria-labelledby='p-Other_Information-label'>
+            <h3 id='p-Other_Information-label'>Other Information</h3>
+
+            <div class="body">
+               <ul>
+                  <li id="n-Support-FOG"><a href="/wiki/index.php?title=Support_FOG">Support FOG</a></li>
+                  <li id="n-Testimonials"><a href="/wiki/index.php?title=Testimonials">Testimonials</a></li>
+                  <li id="n-Articles-Featuring-FOG"><a href="/wiki/index.php?title=Articles_Featuring_FOG">Articles Featuring FOG</a></li>
+                  <li id="n-Video-Tutorials"><a href="http://www.fogproject.org/index.php?option=com_content&amp;task=view&amp;id=41&amp;Itemid=47" rel="nofollow">Video Tutorials</a></li>
+               </ul>
+            </div>
+         </div>
+         <div class="portal" role="navigation" id='p-Special_Tools' aria-labelledby='p-Special_Tools-label'>
+            <h3 id='p-Special_Tools-label'>Special Tools</h3>
+
+            <div class="body">
+               <ul>
+                  <li id="n-multiupload-toolbox-.28.22Upload-multiple-files.22.29."><a href="/wiki/index.php?title=Special:MultiUpload">multiupload-toolbox (&quot;Upload multiple files&quot;).</a></li>
+               </ul>
+            </div>
+         </div>
+         <div class="portal" role="navigation" id='p-tb' aria-labelledby='p-tb-label'>
+            <h3 id='p-tb-label'>Tools</h3>
+
+            <div class="body">
+               <ul>
+                  <li id="t-whatlinkshere"><a href="/wiki/index.php?title=Special:WhatLinksHere/ProxyDHCP_with_dnsmasq" title="A list of all wiki pages that link here [j]" accesskey="j">What links here</a></li>
+                  <li id="t-recentchangeslinked"><a href="/wiki/index.php?title=Special:RecentChangesLinked/ProxyDHCP_with_dnsmasq" rel="nofollow" title="Recent changes in pages linked from this page [k]" accesskey="k">Related changes</a></li>
+                  <li id="t-upload"><a href="/wiki/index.php?title=Special:MultiUpload" title="Upload files [u]" accesskey="u">Upload file</a></li>
+                  <li id="t-specialpages"><a href="/wiki/index.php?title=Special:SpecialPages" title="A list of all special pages [q]" accesskey="q">Special pages</a></li>
+                  <li id="t-print"><a href="/wiki/index.php?title=ProxyDHCP_with_dnsmasq&amp;printable=yes" rel="alternate" title="Printable version of this page [p]" accesskey="p">Printable version</a></li>
+                  <li id="t-permalink"><a href="/wiki/index.php?title=ProxyDHCP_with_dnsmasq&amp;oldid=12589" title="Permanent link to this revision of the page">Permanent link</a></li>
+                  <li id="t-info"><a href="/wiki/index.php?title=ProxyDHCP_with_dnsmasq&amp;action=info" title="More information about this page">Page information</a></li>
+               </ul>
+            </div>
+         </div>
+      </div>
+   </div>
+   <div id="footer" role="contentinfo">
+      <ul id="footer-info">
+         <li id="footer-info-lastmod"> This page was last edited on 17 November 2018, at 13:01.</li>
+      </ul>
+      <ul id="footer-places">
+         <li id="footer-places-privacy"><a href="/wiki/index.php?title=Fogwiki:Privacy_policy" title="Fogwiki:Privacy policy">Privacy policy</a></li>
+         <li id="footer-places-about"><a href="/wiki/index.php?title=Fogwiki:About" title="Fogwiki:About">About FOG Project</a></li>
+         <li id="footer-places-disclaimer"><a href="/wiki/index.php?title=Fogwiki:General_disclaimer" title="Fogwiki:General disclaimer">Disclaimers</a></li>
+      </ul>
+      <ul id="footer-icons" class="noprint">
+         <li id="footer-poweredbyico">
+            <a href="//www.mediawiki.org/"><img src="/wiki/resources/assets/poweredby_mediawiki_88x31.png" alt="Powered by MediaWiki" srcset="/wiki/resources/assets/poweredby_mediawiki_132x47.png 1.5x, /wiki/resources/assets/poweredby_mediawiki_176x62.png 2x" width="88" height="31" /></a>
+         </li>
+      </ul>
+      <div style="clear:both"></div>
+   </div>
+   <script>(window.RLQ = window.RLQ || []).push(function () { mw.config.set({ "wgPageParseReport": { "limitreport": { "cputime": "0.014", "walltime": "0.015", "ppvisitednodes": { "value": 142, "limit": 1000000 }, "ppgeneratednodes": { "value": 382, "limit": 1000000 }, "postexpandincludesize": { "value": 0, "limit": 2097152 }, "templateargumentsize": { "value": 0, "limit": 2097152 }, "expansiondepth": { "value": 2, "limit": 40 }, "expensivefunctioncount": { "value": 0, "limit": 100 }, "timingprofile": ["100.00%    0.000      1 -total"] }, "cachereport": { "timestamp": "20261223080950", "ttl": 86400, "transientcontent": false } } }); });</script>
+   <script>(window.RLQ = window.RLQ || []).push(function () { mw.config.set({ "wgBackendResponseTime": 55 }); });</script>
+</body>
+
+</html>
