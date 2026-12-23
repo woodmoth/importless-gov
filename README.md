@@ -33,6 +33,10 @@ N.B.\
   * настройки
     * [/etc/environment](/guides/network/proxy/src/environment)
     * [/etc/hosts](/guides/network/proxy/src/hosts)
+* Настройка **Cisco**
+  * [коротко](/guides/network/cisco/starters/terminal.sh)
+  * [понятно](/guides/network/cisco/starters/guide.md)
+    * [настройки](/guides/network/cisco/starters/src/specs.md)
 
 ### Антивирусное программное обеспечение
 * Kaspersky Endpoint Security for Linux
