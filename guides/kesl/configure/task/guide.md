@@ -1,5 +1,7 @@
 # Справка
+
 `kesl-control --help`
+
 ```txt
 [-T] --get-task-list                  получить список всех задач
                                       --json в формате json
@@ -21,20 +23,27 @@
 ```
 
 # Примеры использования
+
 ## Разрешить WiFI на АРМ
+
 ### Коротко
+
 ```bash
 sudo kesl-control --set-settings 15 DeviceClass.WiFiAdapter=Allow
 ```
 
 ### Понятно
+
 Запрос на просмотр всех текущих задач (правил)\
 Kaspersky Endpoint Security for Linux:
+
 ```bash
 sudo kesl-control --get-task-list | less
 ```
+
 Отрывок вывода команды с названиями и состоянием задачи,\
 которую мы изменяем:
+
 ```txt
 Имя: Device_Control
     Идентификатор  : 15
@@ -43,14 +52,19 @@ sudo kesl-control --get-task-list | less
 ```
 
 Запрос на получение текущих настроек задачи:
+
 ```bash
 sudo kesl-control --get-settings 15 | less
 ```
+
 ИЛИ
+
 ```bash
 sudo kesl-control --get-settings Device_Control | less
 ```
+
 Отрывок вывода команды с настройками задачи:
+
 ```txt
 [DeviceClass]
 HardDrive=DependsOnBus
@@ -58,10 +72,13 @@ WiFiAdapter=Block
 ```
 
 Разрешить использование WiFI адаптеров:
+
 ```bash
 sudo kesl-control --set-settings 15 DeviceClass.WiFiAdapter=Allow
 ```
+
 ИЛИ
+
 ```bash
 sudo kesl-control --set-settings Device_Control DeviceClass.WiFiAdapter=Allow
 ```
