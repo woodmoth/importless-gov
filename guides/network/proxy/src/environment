@@ -1,0 +1,4 @@
+export http_proxy=http://proxy.server.dns.name:8080/
+export https_proxy="https://proxy.server.dns.name:8080/"
+
+export no_proxy="localhost,127.0.0.1,.our.business.internal.domain.suffix,10.110.10.0/24"

@@ -26,6 +26,14 @@ N.B.\
       * [/etc/dnsmasq.d/fog.conf](/guides/fog/install/with-external-dhcp/src/fog.conf)
       * [/etc/systemd/system/fog-pxe-proxy.service](/guides/fog/install/with-external-dhcp/src/fog-pxe-proxy.service)
 
+### Сети
+* Настройка **PROXY** соединения
+  * [коротко](/guides/network/proxy/terminal.sh)
+  * [понятно](/guides/network/proxy/guide.md)
+  * настройки
+    * [/etc/environment](/guides/network/proxy/src/environment)
+    * [/etc/hosts](/guides/network/proxy/src/hosts)
+
 ### Антивирусное программное обеспечение
 * Kaspersky Endpoint Security for Linux
   * Настройки задач безопасности (разрешений)
