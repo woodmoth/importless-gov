@@ -6,7 +6,7 @@ Catalyst 4500 Series Switch
 
 ## Операционная система
 
-`Debian` с `systemd` (Linux Astra 1.8)
+`Debian` `bookworm` с `systemd` (Linux Astra 1.8)
 
 Как определился `CONSOLE` порт Cisco:\
 `ttyUSB0`
