@@ -1,7 +1,7 @@
 echo 'USING RJ45-COM-USB CABLE'
 if lsusb | grep -ie "Serial\|COM\|Port"
 then sudo dmesg | grep -ie --color "ttyUSB\|ttyACM"
-else lsusb
+else watch -n 1 -cd lsusb # Troubleshoot cable / adapter / system.
 fi
 echo 'Checked if COM was detected.'
 echo
@@ -13,7 +13,7 @@ if ! groups | grep -i "dialout"
 then sudo usermod -aG dialout "$USER"
 fi
 systemctl reboot
-echo 'Or terminate sessions using "loginctl terminate session ___".'
+# Or terminate sessions using "loginctl terminate session $___".
 echo
 screen /dev/ttyUSB0 9600
 
