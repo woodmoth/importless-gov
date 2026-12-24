@@ -1,12 +1,14 @@
 echo 'USING "RJ45"-"RS-232"-"USB-A" CABLE'
-if lsusb | grep -ie "Serial\|COM\|Port"
-then sudo dmesg | grep -ie --color "ttyUSB\|ttyACM"
-else watch -n 1 -cd lsusb # Troubleshoot cable / adapter / system.
+echo 'Inserted the cable.'
+echo
+if sudo dmesg | grep -iE --color 'ttyUSB|ttyACM|ttyS'
+then ls -l /dev/tty* | grep -iE --color 'tty[^0-9 ].*$'
+else lsusb # Troubleshoot cable / adapter / system.
 fi
 echo 'Checked if COM was detected.'
 echo
 stat -c '%G' /dev/ttyUSB0
-echo 'See which group has access to the tty.'
+echo 'The group has access to the tty.'
 echo '('dialout' is expected)'
 echo
 if ! groups | grep -i "dialout"
