@@ -33,7 +33,7 @@ N.B.\
   * настройки
     * [/etc/environment](/guides/network/proxy/src/environment)
     * [/etc/hosts](/guides/network/proxy/src/hosts)
-* Настройка **Cisco**
+* Настройка **Cisco Switch**
   * [коротко](/guides/network/cisco/starters/terminal.sh)
   * [понятно](/guides/network/cisco/starters/guide.md)
     * [настройки](/guides/network/cisco/starters/src/specs.md)
