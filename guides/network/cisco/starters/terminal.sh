@@ -1,4 +1,4 @@
-echo 'USING RJ45-COM-USB CABLE'
+echo 'USING "RJ45"-"RS-232"-"USB-A" CABLE'
 if lsusb | grep -ie "Serial\|COM\|Port"
 then sudo dmesg | grep -ie --color "ttyUSB\|ttyACM"
 else watch -n 1 -cd lsusb # Troubleshoot cable / adapter / system.
