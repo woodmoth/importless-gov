@@ -4,6 +4,11 @@
 
 Catalyst 4500 Series Switch
 
+Карты расширения (модули):
+
+* Управляющий модуль
+* Линейная карта под именем `GigabitEthernet3`
+
 ## Операционная система
 
 `Debian` `bookworm` с `systemd` (Linux Astra 1.8)
