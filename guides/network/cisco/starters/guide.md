@@ -110,6 +110,18 @@ no shutdown
 end
 ```
 
+Теперь и мы хотим отключить порт, но не один, а сразу 18:
+
+`range` - для указания диапазона интерфейсов во время настройки
+
+```sh
+configure terminal
+interface range GigabitEthernet 3/3-20
+shutdown
+end
+show ip interface brief
+```
+
 Во время настройки используйте **?**.\
 Справка подробно подскажет всё, что не получилось увидеть с **TAB**.
 
