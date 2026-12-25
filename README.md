@@ -1,5 +1,7 @@
 # НАБОР ПРИМЕЧАНИЙ, ЗАМЕТОК И ССЫЛОК ПО ВОПРОСАМ ИМПОРТОЗАМЕЩЕНИЯ ПРОГРАММНОГО ОБЕСПЕЧЕНИЯ
-# О репозитории
+
+## О репозитории
+
 *Импортозамещение* - коннотация.\
 Я описываю любое "разрешенное" (factum est factum) программное обеспечение, которое можно встретить внутри государственных учреждений и учреждений, по какой-либо причине причастных к отказу от ранее привычных (проприетарных) IT продуктов.\
 То есть, открытое программное обеспечение (реже - проприетарное), работающее на Linux.
@@ -14,7 +16,9 @@ N.B.\
 Статья = пережёванные учебники. Возможны когнитивные искажения.
 
 ## Список статей
+
 ### Операционные системы
+
 * Установка и настройка **FOG** для множественного развёртывания операционных систем в локальных сетях организаций
   * В ЛВС с уже существующим DHCP сервером
     * [коротко](/guides/fog/install/with-external-dhcp/terminal.sh)
@@ -27,6 +31,7 @@ N.B.\
       * [/etc/systemd/system/fog-pxe-proxy.service](/guides/fog/install/with-external-dhcp/src/fog-pxe-proxy.service)
 
 ### Сети
+
 * Настройка **PROXY** соединения
   * [коротко](/guides/network/proxy/terminal.sh)
   * [понятно](/guides/network/proxy/guide.md)
@@ -39,6 +44,7 @@ N.B.\
     * [настройки](/guides/network/cisco/starters/src/specs.md)
 
 ### Антивирусное программное обеспечение
+
 * Kaspersky Endpoint Security for Linux
   * Настройки задач безопасности (разрешений)
     * [понятно](/guides/kesl/configure/task/guide.md)
@@ -46,7 +52,9 @@ N.B.\
 ---
 
 # GIT COMMIT MESSAGES
+
 ## CODES
+
 '*FIX:' = REPAIRED - when something is fixed.\
 '*DEV:' = DEVELOPD - when something continues.\
 '*NEW:' = PRODUCED - when something is created.\
@@ -58,6 +66,7 @@ Attention chain: (little) FIX -> DEV -> NEW -> UTL -> REF -> OVH (critical).
 Depends on the chance of breaking a working feature.
 
 ## STRUCTURE
+
 ```message
 *{CODE}:
 change explanation;
