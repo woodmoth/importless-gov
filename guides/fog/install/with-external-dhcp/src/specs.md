@@ -2,7 +2,7 @@
 
 ## Операционная система
 
-<!-- Ubuntu Server 24.04, approximately -->
+`Ubuntu Server` `noble` (Ubuntu Noble 24.04)
 
 Интерфейсы:\
 `enp2s0` - проводное соединение; основной интерфейс для работы FOG\
