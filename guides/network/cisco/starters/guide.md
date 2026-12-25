@@ -17,14 +17,26 @@
 
 ### Сброс настроек
 
-1. Отключить питание от Cisco Switch
-2. Зажать кнопку `RESET` на управляющем модуле; не отпускать
-3. Подключить питание к Cisco Switch
-4. (*Подключиться к терминалу, следить*)
-5. Дождаться начала сброса Cisco; отпустить
-6. Подключиться к терминалу:
+0. Подключиться к управляющему модулю
+1. Перезапустить Cisco Switch
+2. Прервать автозагрузку системы (**CTRL + C**)
 
-`Would you like to terminate autoinstall? [yes]: no`
+```sh
+set
+confreg
+#  do you wish to change the configuration? y/n  [n]:  y
+# enable  "diagnostic mode"? y/n  [n]:  n
+# enable  "use net in IP bcast address"? y/n  [n]:  n
+# disable "load ROM after netboot fails"? y/n  [n]:  n
+# enable  "use all zero broadcast"? y/n  [n]:  n
+# enable  "break/abort has effect"? y/n  [n]:  n
+# enable  "ignore system config info"? y/n  [n]:  y
+# change console baud rate? y/n  [n]:  n
+# change the boot characteristics? y/n  [n]:  n
+# do you wish to save this configuration? y/n  [n]:   y
+# You must reset or power cycle for new configuration to take effect
+reset
+```
 
 ### Основные команды
 
