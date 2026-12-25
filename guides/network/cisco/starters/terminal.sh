@@ -20,7 +20,7 @@ echo
 screen /dev/ttyUSB0 9600
 
 # ----------------------------------------
-# 'Wait a bit. Then press Enter once.'
-# 'You are inside of the "Switch>" now.'
+# Wait a bit. Then press Enter once.
+# You are inside of the "Switch>" now.
 # ----------------------------------------
 
