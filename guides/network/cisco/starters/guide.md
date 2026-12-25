@@ -67,10 +67,51 @@ reset
 
 #### Создание настроек
 
-`show` - показать содержимое файла
+##### Интерфейсы
 
-<!-- `#show interfaces` -->
-<!-- `#configure terminal` -->
+`show` - показать содержимое файла\
+`brief` - показать кратко
+
+`configure terminal` - войти в режим настройки\
+`end` - покинуть режим настройки
+
+~~Перед настройкой нам нужно определить схему будущей сети~~\
+Перед настройкой нам нужно понять, что именно мы будем настраивать:
+
+```sh
+# Switch#
+show ip interface brief
+## Interface              IP-Address      OK? Method Status                Protocol
+## GigabitEthernet3/1     unassigned      YES unset  up                    up
+## GigabitEthernet3/2     unassigned      YES unset  administratively down down
+```
+
+Значит, в 3-м слоте Cisco Switch есть *модуль*, а в его 1-й *порт* что-то подключено.\
+Второй порт третьего модуля кто-то успел отключить, пока мы не видели.\
+Хотим настроить.
+
+Проверим, не меняли ли на отключенном интерфейсе других настроек:
+
+```sh
+show running-config interface GigabitEthernet 3/2
+# interface GigabitEthernet3/2
+#  shutdown
+# end
+```
+
+Нет, на нём только `shutdown`.
+
+`no`, чтобы **отменить действие команды**, отличное от настроек по-умолчанию:
+
+```sh
+configure terminal
+interface GigabitEthernet 3/2
+no shutdown
+end
+```
+
+Во время настройки используйте **?**.\
+Справка подробно подскажет всё, что не получилось увидеть с **TAB**.
 
 #### Сохранение настроек
 
