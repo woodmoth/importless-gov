@@ -53,7 +53,7 @@ N.B.\
 
 ## GIT COMMIT MESSAGES
 
-## CODES
+### CODES
 
 '*FIX:' = REPAIRED - when something is fixed.\
 '*DEV:' = DEVELOPD - when something continues.\
@@ -65,7 +65,7 @@ N.B.\
 **Attention chain**: (little) FIX -> DEV -> NEW -> UTL -> REF -> OVH (critical).\
 Depends on the chance of breaking a working feature.
 
-## STRUCTURE
+### STRUCTURE
 
 ```message
 *{CODE}:
