@@ -265,6 +265,61 @@ undebug all
 
 #### Маршрутизация
 
+Мы всё ещё находимся на уровне локальной сети.\
+Произведём простейшую операцию: **подключимся напрямую** ко внешнему роутеру с доступом в Интернет и со своим сервером DHCP.
+
+Для подключения к восходящему каналу связи (Uplink) будем использовать `GigabitEthernet2/1` - комбинированный порт линейной сетевой карты. По умолчанию он ожидает подключения волоконно-оптического кабеля (через SFP), но у нас на руках только витая пара. Обозначим:
+
+```sh
+conf term
+int GigabitEthernet2/1
+media-type rj45
+exit
+```
+
+Поскольку мы имеем дело с внешними устройствами, важно указывать режим (назначение) интерфейсов. В целом, есть два состояния: `access` и `trunk`.
+
+`switchport mode access` - принудительно перевести в режим *порта доступа*\
+`switchport mode trunk` - принудительно перевести в режим *магистрального порта*
+
+> **Магистрали** используются для соединения коммутаторов друг с другом.\
+> Так, передача трафика от нескольких виртуальных сетей возможна по одному кабелю. [^19-3](#about-layer-2-ethernet-switching-vlan-trunks-p-19-3)
+
+Сейчас мы явно указываем, что наши интерфейсы **в режиме доступа**, чтобы между ними и внешними устройствами не образовывались магистрали.
+
+Клиентскими портами назначим `range GigabitEthernet3/1-2`.\
+Активируем `spanning-tree portfast` для мгновенного подключения клиентов и перезапустим порты серией команд: `shutdown`, `no shutdown`.
+
+Все три интерфейса нужно добавить в одну и ту же виртуальную сеть, после чего внешний роутер начнёт раздавать адреса и Интернет на клиентские порты через восходящий порт.
+
+Итоговые настройки *интерфейса восходящего канала связи*:
+
+```txt
+!
+interface GigabitEthernet2/1
+ switchport access vlan 13
+ switchport mode access
+ media-type rj45
+end
+```
+
+Итоговые настройки *клиентских интерфейсов*:
+
+```txt
+!
+interface GigabitEthernet3/1
+ switchport access vlan 13
+ switchport mode access
+ spanning-tree portfast
+end
+!
+interface GigabitEthernet3/2
+ switchport access vlan 13
+ switchport mode access
+ spanning-tree portfast
+end
+```
+
 #### Сохранение настроек
 
 `#copy running-config startup-config` - **сохранить настройки** из текущей сессии для последующих сессий (физических перезапусков) Cisco.
@@ -301,5 +356,10 @@ copy bootflash:/backup nvram:/startup-config
 
 ## Источники
 
-* Catalyst 4500 Series Switch Cisco IOS "Software Configuration Guide"
+### Catalyst 4500 Series Switch Cisco IOS "Software Configuration Guide"
+
+#### *About Layer 2 Ethernet Switching*: **VLAN Trunks**, p. 19-3
+
+### URLs
+
 * <https://www.cisco.com/c/en/us/support/docs/switches/catalyst-4000-series-switches/21229-pswdrec-cat4000-supiii-21229.html>
