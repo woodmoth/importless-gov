@@ -200,7 +200,7 @@ interface range GigabitEthernet 3/16-20
 switchport access vlan 11
 end
 show vlan br
-show ip inter br
+show ip int br
 ```
 
 Ранее мы отключали `range GigabitEthernet 3/3-20`, к тому же `vlan` интерфейсы по умолчанию создаются уже отключенными. Исправим.
@@ -250,7 +250,7 @@ debug ip dhcp server packet
 
 ```sh
 conf term
-inter range GigabitEthernet 3/3-20
+int range GigabitEthernet 3/3-20
 spanning-tree portfast
 end
 ```
