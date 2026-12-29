@@ -1,3 +1,7 @@
+---
+tags: bonus, legacy
+---
+
 # Настройка **Cisco Switch**
 
 ## Подготовка
